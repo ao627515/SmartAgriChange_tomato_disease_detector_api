@@ -6,7 +6,8 @@ from io import BytesIO
 from PIL import Image
 from tensorflow.keras.preprocessing import image
 from tensorflow.keras.models import load_model
-import logging
+from .config import settings
+from .logging_config import logging
 
 logger = logging.getLogger(__name__)
 

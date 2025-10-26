@@ -678,3 +678,6 @@ RuntimeError: Les classes ne sont pas chargées. Appelle load_class_indices() av
 2025-10-26 07:24:58,589 - INFO - app.main - Démarrage de l'application CropPredictor
 2025-10-26 07:24:58,589 - INFO - app.tomato_diseases_model_service - ✅ Fichier class_indices chargé avec succès.
 2025-10-26 07:24:59,735 - INFO - app.tomato_diseases_model_service - ✅ Modèle chargé avec succès.
+2025-10-26 08:20:32,770 - INFO - app.main - Démarrage de l'application CropPredictor
+2025-10-26 08:20:32,771 - INFO - app.tomato_diseases_model_service - ✅ Fichier class_indices chargé avec succès.
+2025-10-26 08:20:34,903 - INFO - app.tomato_diseases_model_service - ✅ Modèle chargé avec succès.
